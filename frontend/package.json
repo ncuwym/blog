@@ -1,0 +1,30 @@
+{
+  "name": "devblog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "cd backend && mvn spring-boot:run"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "element-plus": "^2.4.4",
+    "express": "^4.18.2",
+    "gitalk": "^1.8.0",
+    "highlight.js": "^11.9.0",
+    "marked": "^11.1.0",
+    "pinia": "^2.1.7",
+    "sql.js": "^1.10.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.2",
+    "vite": "^5.0.10"
+  }
+}
